@@ -1,0 +1,1 @@
+1. In jwtToken class remove secret key to env file.
